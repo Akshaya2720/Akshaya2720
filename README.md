@@ -1,662 +1,509 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:191919,50:454039,100:B49B72&text=AKSHAYA%20R&fontColor=F5F0E8&fontSize=65&fontAlignY=35&desc=Artificial%20Intelligence%20%26%20Data%20Science&descAlignY=56&descSize=18&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:241B35,50:795A91,100:E9A8A0&text=AKSHAYA%20R&fontSize=75&fontColor=ffffff&animation=twinkling&stroke=ffffff&strokeWidth=0.5&desc=INTELLIGENCE%20IN%20MOTION&descSize=18&descAlignY=75"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=B49B72&center=true&vCenter=true&width=850&height=60&lines=Turning+Data+into+Intelligence;Building+AI+for+Real-World+Problems;Exploring+Healthcare+AI+and+Medical+Imaging;Learning.+Researching.+Engineering." />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=22&duration=2500&pause=700&color=C69BCF&center=true&vCenter=true&width=850&height=60&lines=Artificial+Intelligence+%26+Data+Science;Engineering+Intelligent+Systems;Exploring+the+Future+of+Healthcare+AI;From+Raw+Data+to+Real-World+Impact;Always+Learning.+Always+Building."/>
 
 <br>
 
 <a href="https://akshaya2720.github.io/Portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-191919?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-795A91?style=for-the-badge&logo=safari&logoColor=white"/>
 </a>
+
 <a href="https://www.linkedin.com/in/akshaya-r-92a062298/">
-<img src="https://img.shields.io/badge/LinkedIn-B49B72?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-241B35?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
 <a href="mailto:akshayar9702@gmail.com">
-<img src="https://img.shields.io/badge/Email-454039?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/Akshaya2720">
-<img src="https://img.shields.io/badge/GitHub-191919?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/CONTACT-E9A8A0?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=Akshaya2720&label=Profile+Visitors&color=B49B72&style=flat-square"/>
-<img src="https://img.shields.io/github/followers/Akshaya2720?label=Followers&color=B49B72&style=flat-square"/>
-<img src="https://img.shields.io/github/stars/Akshaya2720?affiliations=OWNER&color=B49B72&style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=Akshaya2720&label=PROFILE+VIEWS&color=795A91&style=flat-square"/>
 
 </div>
 
 ---
 
-## 01 / About Me
+## Behind the Intelligence
 
-> Building intelligent systems at the intersection of
-> artificial intelligence, engineering and human needs.
+<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-I am a final-year B.Tech Artificial Intelligence and Data
-Science undergraduate with hands-on experience in machine
-learning, deep learning, computer vision, natural language
-processing and LLM-powered applications.
+I'm **Akshaya R**, an Artificial Intelligence and
+Data Science undergraduate from Kerala, India.
 
-My interests extend beyond model development to building
-complete AI systems that address real-world problems in
-healthcare, education, sustainability and automation.
+I build AI applications that connect research,
+engineering and real-world problems.
 
-I am currently exploring medical imaging, PACS, DICOM,
-Generative AI and intelligent automation.
+- Final-year B.Tech AI & Data Science
+- Graduating in 2027
+- CGPA: 8.47
+- Former AI Intern at Keltron
+- Exploring Healthcare AI, PACS and DICOM
+- Interested in Generative AI and intelligent automation
+
+<br clear="both"/>
 
 ```python
-class Akshaya:
-
-    def __init__(self):
-        self.name = "Akshaya R"
-        self.location = "Kerala, India"
-        self.degree = "B.Tech AI & Data Science"
-        self.graduation = 2027
-        self.cgpa = 8.47
-
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Computer Vision",
-            "Generative AI",
-            "Healthcare AI",
-            "Intelligent Automation"
-        ]
-
-        self.currently_learning = [
-            "PACS & DICOM",
-            "Medical Image Analysis",
-            "RAG Architectures",
-            "AI System Deployment"
-        ]
-
-    def objective(self):
-        return "Build technology that solves meaningful problems."
+akshaya = {
+    "mindset": "Research. Build. Experiment. Repeat.",
+    "passion": "Artificial Intelligence",
+    "focus": ["Healthcare AI", "Generative AI", "Computer Vision"],
+    "currently_learning": ["PACS", "DICOM", "RAG"],
+    "status": "Building the next idea..."
+}
 ```
-
----
-
-## 02 / Academic Profile
 
 <div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:241B35,50:E9A8A0,100:795A91"/>
+
+</div>
+
+## The Innovation Lab
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=18&duration=2000&pause=500&color=C69BCF&center=true&width=650&lines=Experiment+01+%3A+Healthcare;Experiment+02+%3A+Computer+Vision;Experiment+03+%3A+Generative+AI;Experiment+04+%3A+Sustainability"/>
+
+</div>
+
 <table>
 <tr>
-<td align="center" width="33%">
-<h2>8.47</h2>
-B.Tech CGPA
+<td width="50%" valign="top">
+
+<h3>01 — AASHVAS</h3>
+
+<img src="https://img.shields.io/badge/HEALTHCARE_AI-E9A8A0?style=flat-square"/>
+
+**Listening to joints. Understanding risk.**
+
+Acoustic machine learning prototype for identifying
+potential osteoarthritis risk from knee joint sounds.
+
+```text
+Acoustic Signal
+      ↓
+FFT & Feature Extraction
+      ↓
+XGBoost Classifier
+      ↓
+Risk Screening
+```
+
+**Experimental accuracy:** ~75%
+
+`Python` `FFT` `XGBoost` `ML`
+
 </td>
-<td align="center" width="33%">
-<h2>95%</h2>
-Higher Secondary
+
+<td width="50%" valign="top">
+
+<h3>02 — ParkXplore</h3>
+
+<img src="https://img.shields.io/badge/COMPUTER_VISION-795A91?style=flat-square"/>
+
+**Parking intelligence without boundaries.**
+
+Real-time parking occupancy detection for
+unstructured parking environments.
+
+```text
+Camera Feed
+      ↓
+YOLO Vehicle Detection
+      ↓
+Point-Based Slot Mapping
+      ↓
+Occupancy Analysis
+```
+
+`YOLO` `OpenCV` `Roboflow`
+
 </td>
-<td align="center" width="33%">
-<h2>2027</h2>
-Graduation
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>03 — Easy Bee</h3>
+
+<img src="https://img.shields.io/badge/GENERATIVE_AI-C69BCF?style=flat-square"/>
+
+**Learning through intelligent conversations.**
+
+Adaptive AI learning assistant powered by
+textbook knowledge, LLMs and voice interaction.
+
+```text
+Student Voice
+      ↓
+Speech Recognition
+      ↓
+Textbook + Qwen LLM
+      ↓
+Avatar Voice Response
+```
+
+`Qwen` `OpenRouter` `Whisper` `gTTS` `MySQL`
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>04 — DeepSolar Guard</h3>
+
+<img src="https://img.shields.io/badge/SUSTAINABLE_AI-E9A8A0?style=flat-square"/>
+
+**Understanding rooftops from above.**
+
+AI-powered solar panel detection and
+area estimation using satellite imagery.
+
+```text
+Satellite Imagery
+      ↓
+Image Preprocessing
+      ↓
+YOLO Segmentation
+      ↓
+Solar Area Estimation
+```
+
+`YOLO` `ArcGIS` `Python`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>05 — LitLoom</h3>
+
+<img src="https://img.shields.io/badge/NATURAL_LANGUAGE_PROCESSING-795A91?style=flat-square"/>
+
+**Where literature meets intelligence.**
+
+Automated poetry analysis with sentiment,
+rhyme scheme, tone and structural analysis.
+
+`Python` `NLP` `Tkinter`
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>06 — Mini PACS</h3>
+
+<img src="https://img.shields.io/badge/RESEARCH_IN_PROGRESS-C69BCF?style=flat-square"/>
+
+**Exploring the future of medical imaging.**
+
+Learning to build medical image storage,
+visualisation and AI-assisted analysis systems.
+
+`Orthanc` `OHIF` `DICOM` `Python`
+
 </td>
 </tr>
 </table>
 
-</div>
-
-| Qualification | Institution | Result |
-|---|---|---|
-| B.Tech Artificial Intelligence & Data Science | Sreepathy Institute of Management and Technology | 8.47 CGPA |
-| VHSE – Junior Software Developer | Kerala | 95% |
-| SSLC | Kerala | 85% |
-
 ---
 
-## 03 / Engineering & Research Interests
+## Beyond the Model
 
 <table>
 <tr>
 <td width="50%">
+
+### TAKE ONE
+
+A digital call sheet application for film production.
+
+<a href="https://github.com/Akshaya2720/take-one">
+<img src="https://img.shields.io/badge/SOURCE_CODE-241B35?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://akshaya2720.github.io/take-one/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-795A91?style=for-the-badge"/>
+</a>
+
+</td>
+<td width="50%">
+
+### MUSE AI
+
+An experimental AI-powered creative studio.
+
+<a href="https://github.com/Akshaya2720/MUSE-AI-Creative-Studio">
+<img src="https://img.shields.io/badge/SOURCE_CODE-241B35?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## Inside My Neural Network
+
+```mermaid
+mindmap
+  root((AKSHAYA))
+    Artificial Intelligence
+      Machine Learning
+      Deep Learning
+      Computer Vision
+      NLP
+    Generative AI
+      LLMs
+      RAG
+      Agentic AI
+      Voice AI
+    Healthcare AI
+      PACS
+      DICOM
+      Medical Imaging
+      Signal Processing
+    Engineering
+      Python
+      APIs
+      Databases
+      Deployment
+    Innovation
+      Research
+      Hackathons
+      Product Development
+```
+
+---
+
+## Technology Ecosystem
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=18&duration=2000&pause=500&color=C69BCF&center=true&width=650&lines=Languages+%2F%2F+Frameworks+%2F%2F+Intelligence;Tools+that+turn+ideas+into+systems"/>
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=python,r,java,c,cpp,js,html,css&perline=8"/>
 
 ### Artificial Intelligence
 
-- Machine Learning
-- Deep Learning
-- Predictive Modelling
-- Neural Networks
-- Model Evaluation
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn&perline=8"/>
 
-</td>
-<td width="50%">
+<br><br>
 
-### Generative AI
+<img src="https://img.shields.io/badge/YOLO-795A91?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/XGBoost-E9A8A0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Pandas-241B35?style=for-the-badge&logo=pandas"/>
+<img src="https://img.shields.io/badge/NumPy-795A91?style=for-the-badge&logo=numpy"/>
+<img src="https://img.shields.io/badge/HuggingFace-E9A8A0?style=for-the-badge&logo=huggingface"/>
 
-- Large Language Models
-- Retrieval-Augmented Generation
-- Agentic AI
-- Voice AI
-- Intelligent Automation
+### Application Engineering
 
-</td>
-</tr>
+<img src="https://skillicons.dev/icons?i=fastapi,django,react,nextjs,nodejs,flutter&perline=8"/>
 
-<tr>
-<td width="50%">
+### Infrastructure & Databases
 
-### Computer Vision
-
-- Object Detection
-- Image Classification
-- Image Segmentation
-- Video Analytics
-- Image Processing
-
-</td>
-<td width="50%">
-
-### Healthcare Technology
-
-- Medical Image Analysis
-- Acoustic Signal Processing
-- PACS & DICOM
-- AI-Assisted Screening
-- Clinical AI Research
-
-</td>
-</tr>
-</table>
-
----
-
-## 04 / Selected Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>AASHVAS</h3>
-
-<b>Acoustic AI for Joint Health Screening</b>
-
-An AI-based research prototype that analyses knee
-joint sounds to identify potential osteoarthritis risk.
-
-- Acoustic feature extraction
-- Fast Fourier Transform
-- Signal preprocessing
-- Machine learning classification
-- Approximately 75% experimental binary classification accuracy
-
-<b>Technology</b>
-
-`Python` `XGBoost` `FFT` `Scikit-learn` `Signal Processing`
-
-<br>
-
-<img src="https://img.shields.io/badge/Domain-Healthcare_AI-B49B72?style=flat-square"/>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>ParkXplore</h3>
-
-<b>Boundary-Free Smart Parking Detection</b>
-
-A computer vision system designed to detect vehicles
-and estimate parking occupancy in unstructured
-parking environments.
-
-- Real-time vehicle detection
-- Custom Roboflow dataset
-- Point-based parking slot mapping
-- Video processing
-
-<b>Technology</b>
-
-`Python` `YOLO` `OpenCV` `Roboflow`
-
-<br>
-
-<img src="https://img.shields.io/badge/Domain-Computer_Vision-B49B72?style=flat-square"/>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3>Easy Bee</h3>
-
-<b>Adaptive AI Learning Assistant</b>
-
-An ongoing educational AI platform that provides
-interactive learning assistance using textbook
-knowledge and voice-based communication.
-
-- CBSE Class 6 knowledge base
-- Qwen LLM integration
-- Speech-to-text processing
-- Avatar-based voice responses
-- Student data management
-
-<b>Technology</b>
-
-`Python` `Qwen` `OpenRouter` `Whisper` `gTTS` `MySQL`
-
-<br>
-
-<img src="https://img.shields.io/badge/Status-In_Development-B49B72?style=flat-square"/>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>DeepSolar Guard</h3>
-
-<b>AI-Powered Solar Panel Detection</b>
-
-A computer vision solution for detecting rooftop
-solar panels and estimating their coverage area
-using historical satellite imagery.
-
-- Satellite image analysis
-- Object segmentation
-- Rooftop solar panel detection
-- Area estimation
-
-<b>Technology</b>
-
-`Python` `YOLO Segmentation` `OpenCV` `ArcGIS Wayback`
-
-<br>
-
-<img src="https://img.shields.io/badge/Domain-Sustainable_AI-B49B72?style=flat-square"/>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3>LitLoom</h3>
-
-<b>Intelligent Poetry Analysis</b>
-
-An NLP-based application that automates the
-structural and linguistic analysis of poetry.
-
-- Sentiment analysis
-- Rhyme scheme extraction
-- Tone identification
-- Poetry structure analysis
-
-<b>Technology</b>
-
-`Python` `NLP` `NLTK` `Tkinter`
-
-<br>
-
-<img src="https://img.shields.io/badge/Domain-Natural_Language_Processing-B49B72?style=flat-square"/>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>Mini PACS</h3>
-
-<b>Medical Imaging & AI Learning Project</b>
-
-An ongoing exploration of medical image storage,
-retrieval, visualisation and AI-assisted analysis.
-
-- DICOM image processing
-- Medical imaging workflows
-- PACS architecture
-- Medical image metadata extraction
-- AI integration
-
-<b>Technology</b>
-
-`Python` `Orthanc` `OHIF` `DICOM` `PyTorch`
-
-<br>
-
-<img src="https://img.shields.io/badge/Status-Learning_and_Development-B49B72?style=flat-square"/>
-
-</td>
-</tr>
-</table>
-
----
-
-## 05 / Product Engineering
-
-Beyond AI model development, I explore product design,
-software engineering and interactive web applications.
-
-| Project | Description | Repository |
-|---|---|---|
-| TAKE ONE | Film production call sheet application | [View Project](https://github.com/Akshaya2720/take-one) |
-| MUSE AI | AI-powered creative studio prototype | [View Project](https://github.com/Akshaya2720/MUSE-AI-Creative-Studio) |
-| Portfolio | Personal developer portfolio | [View Website](https://akshaya2720.github.io/Portfolio/) |
-
-<div align="center">
-
-<a href="https://github.com/Akshaya2720?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_All_Repositories-191919?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,firebase,docker,linux,git,github,vscode&perline=8"/>
 
 </div>
 
 ---
 
-## 06 / Professional Experience
+## My Engineering Journey
 
-### Keltron Knowledge Center
+```mermaid
+timeline
+    title From Learning to Engineering
+    2022 : Junior Software Developer OJT
+         : Web Application Development
+    2023 : B.Tech AI and Data Science
+    2025 : Keltron AI Internship
+         : IEEE Content Lead
+         : PALS Community Lead
+    2026 : IEEE Technical Coordinator
+         : First Prize Paper Presentation
+         : KSUM Pre-Incubation Selection
+         : Healthcare AI Exploration
+    2027 : Expected Graduation
+```
 
-**AI Intern | 2025 | Thrissur, Kerala**
+<details>
+<summary><b>Academic Background</b></summary>
 
-- Worked on artificial intelligence and machine learning applications.
-- Explored natural language processing techniques using Python.
-- Developed LitLoom, an automated poetry analysis application.
-- Gained practical exposure to AI application development.
+<br>
+
+| Qualification | Result |
+|---|---|
+| B.Tech AI & Data Science | 8.47 CGPA |
+| VHSE Junior Software Developer | 95% |
+| SSLC | 85% |
+
+Sreepathy Institute of Management and Technology,
+Palakkad, Kerala.
+
+2023 – 2027
+
+</details>
+
+<details>
+<summary><b>Professional Experience</b></summary>
+
+<br>
+
+### Keltron Knowledge Center — AI Intern
+
+2025 | Thrissur
+
+Worked on AI, machine learning and NLP applications.
+Developed the LitLoom poetry analysis application.
 
 ### Keltron Knowledge Services Group
 
-**Junior Software Developer – OJT | 2022**
+Junior Software Developer OJT | 2022
 
-- Developed web applications using Python and Django.
-- Worked with HTML, CSS and JavaScript.
-- Gained foundational experience in software development
-  and database-driven applications.
+Developed web applications using Python, Django,
+HTML, CSS and JavaScript.
 
----
-
-## 07 / Technical Arsenal
-
-<div align="center">
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python,r,java,cpp,c,js,html,css&theme=light"/>
-
-### Artificial Intelligence & Machine Learning
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn&theme=light"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/NumPy-454039?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-454039?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-454039?style=flat-square"/>
-<img src="https://img.shields.io/badge/YOLO-454039?style=flat-square"/>
-<img src="https://img.shields.io/badge/XGBoost-454039?style=flat-square"/>
-<img src="https://img.shields.io/badge/Hugging_Face-454039?style=flat-square&logo=huggingface"/>
-
-### Generative AI & Intelligent Systems
-
-<img src="https://img.shields.io/badge/LLMs-B49B72?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-B49B72?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Agentic_AI-B49B72?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OpenRouter-B49B72?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Voice_AI-B49B72?style=for-the-badge"/>
-
-### Software Development
-
-<img src="https://skillicons.dev/icons?i=fastapi,django,react,nextjs,nodejs,flutter&theme=light"/>
-
-### Databases
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,firebase&theme=light"/>
-
-### Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,windows,vscode&theme=light"/>
-
-</div>
-
----
-
-## 08 / How I Build AI Systems
-
-```mermaid
-graph TD
-    A[Real World Problem] --> B[Research and Problem Definition]
-    B --> C[Data Collection]
-    C --> D[Data Preprocessing]
-    D --> E[Model Development]
-    E --> F[Training and Evaluation]
-    F --> G[Application Integration]
-    G --> H[Testing and Deployment]
-    H --> I[Continuous Improvement]
-    I --> E
-
-    classDef main fill:#B49B72,stroke:#454039,color:#191919;
-    class A,H,I main;
-```
-
----
-
-## 09 / Achievements & Recognition
-
-| Achievement | Recognition |
-|---|---|
-| She Builds Tech 3.0 | Top 10 Team – KSUM Pre-Incubation Selection |
-| Paper Presentation | First Prize – Department Level, 2026 |
-| DUK Hackathon | AASHVAS – Healthcare AI Prototype |
-| EcoInnovators Ideathon | DeepSolar Guard – Sustainable AI Solution |
-| Technical Leadership | IEEE Student Branch & PALS |
+</details>
 
 <details>
-<summary><b>Hackathons and Technical Events</b></summary>
+<summary><b>Achievements and Hackathons</b></summary>
 
 <br>
 
-- Agentic AI Hackathon
+- She Builds Tech 3.0 — Top 10 Team
+- Kerala Startup Mission Pre-Incubation Selection
+- First Prize — Paper Presentation, 2026
 - NASA Space Apps Challenge
+- Agentic AI Hackathon
 - Digital University Kerala Hackathon
-- She Builds Tech 3.0
+- Meta Global AI Hackathon
 - HackNova
 - Cepheus
-- EcoInnovators Ideathon
+- EcoInnovators
 - Tink-Her-Hack
-- Smart India Hackathon – Internal
-- Meta Global AI Hackathon
-- ODO Hackathon
+- Smart India Hackathon — Internal
 
 </details>
 
 <details>
-<summary><b>Technical Summits and Workshops</b></summary>
+<summary><b>Leadership and Community</b></summary>
 
 <br>
 
-- India AI Summit – IIT Palakkad
-- TechVerse AI
-- AgentCon
-- IEEE YESS
-- IEDC Cluster Events
-- TechCon
-- STEP – CUSAT
-- DevFest
-- PALS Tinkathon Workshop
-- Robotics Training and Industrial Exposure
+- IEEE SB SIMAT — Technical Coordinator, 2026
+- IEEE SB SIMAT — Content Lead, 2025
+- PALS Community Lead, 2025
+- NSS Volunteer, 2021–2023
 
 </details>
-
----
-
-## 10 / Leadership & Community
-
-<table>
-<tr>
-<td width="50%">
-
-### IEEE SB SIMAT
-
-**Technical Coordinator – 2026**
-
-Technical event coordination, collaborative
-activities and student engagement.
-
-**Content Lead – 2025**
-
-Content development, communication and
-technical event support.
-
-</td>
-
-<td width="50%">
-
-### PALS Community
-
-**Community Lead – 2025**
-
-Student engagement, innovation activities
-and community coordination.
-
-### NSS
-
-**Volunteer – 2021–2023**
-
-Community service and social initiatives.
-
-</td>
-</tr>
-</table>
-
----
-
-## 11 / Certifications
 
 <details>
-<summary><b>View Certifications and Professional Learning</b></summary>
+<summary><b>Certifications</b></summary>
 
 <br>
 
-| Certification | Organisation |
-|---|---|
-| Introduction to Deep Learning and Neural Networks with Keras | IBM |
-| Planning a Generative AI Project | AWS |
-| Real-World Machine Learning | L&T |
-| The Joy of Computing Using Python | NPTEL |
-| English Learning | NPTEL |
-| IT-ITeS SSC – NSQF Level 4 | NASSCOM |
+- IBM — Introduction to Deep Learning with Keras
+- AWS — Planning a Generative AI Project
+- L&T — Real-World Machine Learning
+- NPTEL — Joy of Computing Using Python
+- NASSCOM — IT-ITeS SSC NSQF Level 4
 
 </details>
 
 ---
 
-## 12 / Current Learning Roadmap
+## Currently Exploring
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=20&duration=2500&pause=800&color=E9A8A0&center=true&width=750&lines=Medical+Imaging+Systems;PACS+and+DICOM+Architecture;AI-Assisted+Medical+Image+Analysis;Retrieval-Augmented+Generation;Intelligent+Automation"/>
+
+</div>
 
 ```text
-HEALTHCARE AI
-│
-├── Medical Imaging Fundamentals
-├── DICOM Standards
-├── PACS Architecture
-├── Orthanc & OHIF
-└── AI-Assisted Medical Image Analysis
-
-GENERATIVE AI
-│
-├── Large Language Models
-├── Embeddings & Vector Databases
-├── Retrieval-Augmented Generation
-├── Agentic AI Workflows
-└── Model Evaluation
-
-SOFTWARE ENGINEERING
-│
-├── Python & Data Structures
-├── SQL & Database Management
-├── REST APIs
-├── Docker
-└── AI Application Deployment
+Research Queue
+──────────────────────────────────────────
+[ACTIVE]    Medical Imaging & Healthcare AI
+[ACTIVE]    PACS and DICOM
+[ACTIVE]    Generative AI Applications
+[ACTIVE]    Python & Software Engineering
+[EXPLORING] Clinical AI Research
+──────────────────────────────────────────
 ```
 
 ---
 
-## 13 / GitHub Analytics
+## The Developer Pulse
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Akshaya2720&show_icons=true&hide_border=true&bg_color=191919&title_color=B49B72&text_color=F5F0E8&icon_color=B49B72&include_all_commits=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Akshaya2720&show_icons=true&hide_border=true&bg_color=241B35&title_color=E9A8A0&text_color=ffffff&icon_color=C69BCF"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshaya2720&layout=compact&hide_border=true&bg_color=191919&title_color=B49B72&text_color=F5F0E8"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshaya2720&layout=compact&hide_border=true&bg_color=241B35&title_color=E9A8A0&text_color=ffffff"/>
 
 <br><br>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Akshaya2720&hide_border=true&background=191919&ring=B49B72&fire=B49B72&currStreakLabel=B49B72&sideLabels=F5F0E8&dates=B49B72&currStreakNum=F5F0E8&sideNums=F5F0E8"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=Akshaya2720&hide_border=true&background=241B35&ring=E9A8A0&fire=C69BCF&currStreakLabel=E9A8A0&sideLabels=ffffff&dates=C69BCF&currStreakNum=ffffff&sideNums=ffffff"/>
 
 </div>
 
 ---
 
-## 14 / Contribution Activity
+## Intelligence Never Sleeps
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Akshaya2720&bg_color=191919&color=B49B72&line=B49B72&point=F5F0E8&area=true&hide_border=true&custom_title=Engineering%20Activity"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Akshaya2720&bg_color=241B35&color=E9A8A0&line=C69BCF&point=ffffff&area=true&hide_border=true&custom_title=The%20Building%20Process"/>
 
 </div>
 
 ---
 
-## 15 / Open to Opportunities
-
-I am interested in internship and entry-level opportunities
-where I can contribute to meaningful engineering projects
-while developing my technical and research capabilities.
+## Watch My Contributions Come Alive
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/AI_Engineering-191919?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Machine_Learning-454039?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data_Science-B49B72?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Computer_Vision-191919?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Generative_AI-454039?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Healthcare_AI-B49B72?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Software_Development-191919?style=for-the-badge"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akshaya2720/Akshaya2720/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Akshaya2720/Akshaya2720/output/github-contribution-grid-snake.svg"/>
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Akshaya2720/Akshaya2720/output/github-contribution-grid-snake.svg"/>
+</picture>
 
 </div>
 
 ---
 
-## 16 / Beyond Engineering
-
-- Research and innovation
-- Technical communities
-- Entrepreneurship and product development
-- Creative technology
-- Continuous learning
-
-**Languages:** English, Malayalam, Hindi and Marathi.
-
----
-
 <div align="center">
 
-## Let's Connect
+## Open for the Next Challenge
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=17&duration=2500&pause=700&color=C69BCF&center=true&width=750&lines=AI+Engineering+Opportunities;Machine+Learning+and+Data+Science;Healthcare+AI+and+Research;Generative+AI+and+Product+Engineering"/>
+
+<br>
 
 <a href="https://akshaya2720.github.io/Portfolio/">
-<img src="https://img.shields.io/badge/Personal_Website-191919?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-795A91?style=for-the-badge&logo=safari&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/akshaya-r-92a062298/">
-<img src="https://img.shields.io/badge/LinkedIn-B49B72?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-241B35?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:akshayar9702@gmail.com">
-<img src="https://img.shields.io/badge/Email-454039?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-E9A8A0?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br><br>
 
-### Research. Engineer. Iterate.
+<i>Curiosity is the beginning of intelligence.</i>
 
-*Technology becomes meaningful when it solves a real problem.*
+<br><br>
 
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=130&color=0:191919,50:454039,100:B49B72"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=150&color=0:241B35,50:795A91,100:E9A8A0&animation=twinkling"/>
 
 </div>
